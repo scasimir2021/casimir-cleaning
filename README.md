@@ -4,9 +4,8 @@ Marketing landing page for the Casimir Cleaning business manager. Static HTML +
 one stylesheet, no build step, no JavaScript.
 
 - **Live:** https://scasimir2021.github.io/casimir-cleaning/
-- **Source of truth:** `C:/trio/Projects/casimir_cleaning_public` on dev-desktop
 - **Deploy:** push `main` → GitHub Actions Pages workflow (`.github/workflows/pages.yml`)
-- **The product it sells:** `C:/trio/Projects/casimir_cleaning` (internal app, pc-black `:4081`)
+- **The product it sells:** the Casimir Cleaning manager, a separate private app
 
 ```
 index.html              the whole page
@@ -31,6 +30,6 @@ If the app's palette changes, update `:root` here to match.
 ## Boundaries
 
 This repository is public. It must never contain client names, addresses,
-invoices, photos, database files, tokens, or internal URLs (`10.10.10.*`,
-`*.ts.net`). Contact details on the page are Steven's already-public business
+invoices, photos, database files, tokens, internal URLs or private network
+addresses. Contact details on the page are Steven's already-public business
 phone and email.

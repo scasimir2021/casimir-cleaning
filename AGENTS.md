@@ -5,15 +5,14 @@ internal Casimir Cleaning manager.
 
 ## Identity and boundaries
 
-- Public source: `C:/trio/Projects/casimir_cleaning_public`
 - Public repo: `scasimir2021/casimir-cleaning`, branch `main`
 - Live URL: `https://scasimir2021.github.io/casimir-cleaning/`
-- Internal app source: `C:/trio/Projects/casimir_cleaning`
-- Internal live app: pc-black `:4081`, systemd `casimir-cleaning`
+- The private Casimir Cleaning manager is a separate private app and
+  repository. Nothing from it belongs here.
 
 Never copy internal clients, addresses, invoices, notes, schedules, database
-files or client photos into this repository. Never publish LAN addresses
-(`10.10.10.*`), tailnet hostnames (`*.ts.net`), or any token.
+files or client photos into this repository. Never publish private network
+addresses, internal hostnames, file paths from the build machines, or any token.
 
 The hero "screenshot" is hand-written markup, deliberately: a real screenshot of
 the app risks shipping client data. Keep it that way — if you refresh it, edit
